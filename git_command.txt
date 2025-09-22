@@ -1,0 +1,16 @@
+
+git rm --cached testing.py
+  320  git status
+  321  git add testing.py
+  322  git status
+  323  git commit -m "adding track" 
+  324   git status
+  325  git commit -m "added "
+  326  git config user.name "Mohammed Istiaque Islam"
+  327  git config user.email "jisan6347@gmail.com"
+  328  git commit -m "added"
+  329  git status
+  330  ls -l
+  331  rm testing.py
+  332  git status
+  333  git restore testing.py
