@@ -1,0 +1,1 @@
+print("hello dosto, ki obostha ajkaal")
