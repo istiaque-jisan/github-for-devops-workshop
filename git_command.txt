@@ -14,3 +14,8 @@ git rm --cached testing.py
   331  rm testing.py
   332  git status
   333  git restore testing.py
+  git remote add origin https://github.com/istiaque-jisan/github-for-devops-workshop.git
+  345  git remote -v
+  346  git remote set-url origin https://tokaen_Key@github.com/githup_account_user-name/repository-name.git
+  347  git remote -v
+  348  git push origin master
